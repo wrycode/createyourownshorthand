@@ -1,9 +1,6 @@
 [Archived] Free instruction manual and software tool for creating your own shorthand system.
 
-Most information can be found on the website itself, visit it
-[here](https://createyourownshorthand.com/). This README contains
-development information.
-
+Most information can be found on the website itself, visit it [here](https://createyourownshorthand.wrycode.com). This README contains development information.
 
 # Development
 
@@ -23,7 +20,6 @@ $ GOARCH=wasm GOOS=js go build -o static/main.wasm main.go render.go
 ```
 
 If you want to use the backend rendering code without the website, edit `options.json` directly and run the code with `go run command.go render.go`.
-
 
 # TODO
 - add known issues
